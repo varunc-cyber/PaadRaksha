@@ -20,7 +20,7 @@ KPR Institute of Engineering and Technology
 - **[Download the Android app](https://drive.google.com/file/d/1p_Ao4yS2Ec0peXh6tkcnZ1lMCQjF-Xni/view?usp=drivesdk)** · Google Drive · Android 8+
 - **[Watch the prototype demo](https://youtu.be/kKPWmb8m49c)** · YouTube · [Jump to the live screening at 2:31](https://youtu.be/kKPWmb8m49c?t=151)
 - **[Watch the team video](https://www.youtube.com/watch?v=XxWUhSQ3NJ0)** · YouTube
-- **[Explore the source code](https://github.com/yeshwanthshaji2006-arch/PaadRaksha#explore-the-source)** · [Five-minute judge test](docs/judge/TEST.md) · [Phone test results](docs/judge/PHONE.md)
+- **[Explore the source code](https://github.com/varunc-cyber/PaadRaksha#explore-the-source)** · [Five-minute judge test](docs/judge/TEST.md) · [Phone test results](docs/judge/PHONE.md)
 
 ## In 30 seconds
 
